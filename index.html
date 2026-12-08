@@ -23,7 +23,7 @@
     .closing{position:relative;overflow:hidden;background:var(--aqua);text-align:center;padding:74px 24px}.closing:before,.closing:after{content:"✿";position:absolute;color:rgba(255,255,255,.45);font-size:5rem}.closing:before{left:8%;top:10px;transform:rotate(-18deg)}.closing:after{right:8%;bottom:-20px;transform:rotate(18deg)}.closing .eyebrow{color:var(--purple-dark)}.closing h2{max-width:690px;margin:10px auto}.closing p{max-width:530px;margin:14px auto 26px;color:#28575b;font-size:.97rem;font-weight:700}.closing .button{background:var(--pink)}
     footer{padding:27px 0;border-top:1px solid var(--line);background:#fff}.footer-inner{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:.74rem;font-weight:700}.footer-brand{font:600 1.1rem var(--display);color:var(--purple)}footer a{text-decoration:none;color:var(--purple)}footer a:hover{color:var(--pink)}
     @media(max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}.card{min-height:300px}}
-    @media(max-width:800px){.wrap{width:min(100% - 36px,600px)}header{height:72px}.navlinks{gap:16px}.navlinks>a:not(.nav-cta){display:none}.nav-cta{padding:10px 16px}.hero{padding:46px 0 68px}.hero-grid{width:min(100% - 36px,600px);grid-template-columns:1fr;gap:37px}.hero h1{font-size:clamp(3.2rem,13vw,5rem)}.hero-photo{height:min(108vw,480px)}.hero-art{width:min(100%,490px)}.intro-inner,.about-grid,.studio-inner,.event-path-grid,.contact-grid{grid-template-columns:1fr;gap:24px}.intro-inner{gap:12px}.section-heading{display:block}.section-heading p{margin-top:12px}.offerings{padding:67px 0}.about{padding:65px 0}.about-grid{gap:38px}.about-image{height:350px}.about h2{font-size:2.65rem}.studio{padding:67px 0}.studio-inner{gap:35px}.studio-quote{font-size:1.45rem}.event-path{padding:65px 0}.contact{padding:70px 0}.contact-grid{gap:32px}.footer-inner{gap:16px;flex-wrap:wrap}.footer-inner>span:last-child{width:100%}}
+    @media(max-width:800px){.schedule-section{padding:67px 0}.schedule-venues{grid-template-columns:1fr}.schedule-item{grid-template-columns:82px 96px 1fr}.schedule-venue{padding:24px}.wrap{width:min(100% - 36px,600px)}header{height:72px}.navlinks{gap:16px}.navlinks>a:not(.nav-cta){display:none}.nav-cta{padding:10px 16px}.hero{padding:46px 0 68px}.hero-grid{width:min(100% - 36px,600px);grid-template-columns:1fr;gap:37px}.hero h1{font-size:clamp(3.2rem,13vw,5rem)}.hero-photo{height:min(108vw,480px)}.hero-art{width:min(100%,490px)}.intro-inner,.about-grid,.studio-inner,.event-path-grid,.contact-grid{grid-template-columns:1fr;gap:24px}.intro-inner{gap:12px}.section-heading{display:block}.section-heading p{margin-top:12px}.offerings{padding:67px 0}.about{padding:65px 0}.about-grid{gap:38px}.about-image{height:350px}.about h2{font-size:2.65rem}.studio{padding:67px 0}.studio-inner{gap:35px}.studio-quote{font-size:1.45rem}.event-path{padding:65px 0}.contact{padding:70px 0}.contact-grid{gap:32px}.footer-inner{gap:16px;flex-wrap:wrap}.footer-inner>span:last-child{width:100%}}
     @media(max-width:520px){.cards{grid-template-columns:1fr}.card{min-height:260px;padding:25px}.contact-form{grid-template-columns:1fr;padding:21px}.field.full,.form-privacy{grid-column:auto}.hero-actions{align-items:flex-start;flex-direction:column}.nav-cta{font-size:.75rem}.brand{font-size:1.17rem}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
@@ -32,7 +32,7 @@
   <header>
     <nav class="nav wrap" aria-label="Main navigation">
       <a class="brand" href="#top">Samantha Lieurance<span>Yoga &amp; Meditation</span></a>
-      <div class="navlinks"><a href="#offerings">Programs</a><a href="#who-its-for">Who it's for</a><a href="#about">About</a><a class="nav-cta" href="#contact">Plan an event&nbsp; ↓</a></div>
+      <div class="navlinks"><a href="#offerings">Programs</a><a href="#schedule">Classes</a><a href="#who-its-for">Who it's for</a><a href="#about">About</a><a class="nav-cta" href="#contact">Plan an event&nbsp; ↓</a></div>
     </nav>
   </header>
   <main id="top">
@@ -65,6 +65,33 @@
         <article class="card"><div class="card-num">03 / Workplaces</div><h3>Corporate events</h3><p>I bring movement and mindfulness to team gatherings, staff events, and workplace wellness programs.</p><a href="#contact">PLAN A CORPORATE EVENT <span>↓</span></a></article>
         <article class="card"><div class="card-num">04 / Nonprofits &amp; communities</div><h3>Group gatherings</h3><p>I work with nonprofits and community organizers to shape a yoga or meditation experience for their group event.</p><a href="#contact">TALK ABOUT YOUR EVENT <span>↓</span></a></article>
         <article class="card"><div class="card-num">05 / Individuals</div><h3>Private lessons</h3><p>I also offer one-on-one yoga and meditation lessons. Tell me what you’re looking for, and I’ll follow up about fit and availability.</p><a href="#contact">ASK ABOUT PRIVATE LESSONS <span>↓</span></a></article>
+      </div>
+    </section>
+    <section class="schedule-section" id="schedule">
+      <div class="wrap">
+        <div class="schedule-intro"><div class="eyebrow">Weekly classes</div><h2>Come practice with me.</h2><p>Join me for a regular class in Fort Collins. All times are local. Schedules can change, so check with the venue to confirm before heading over.</p></div>
+        <div class="schedule-venues">
+          <article class="schedule-venue">
+            <div class="eyebrow">Weekly schedule</div><h3>Om Ananda Yoga</h3>
+            <ul class="schedule-list">
+              <li class="schedule-item"><span class="schedule-day">Wednesday</span><span class="schedule-time">12–1 pm</span><span class="schedule-name">Flow &amp; Restore</span></li>
+              <li class="schedule-item"><span class="schedule-day">Thursday</span><span class="schedule-time">12–1 pm</span><span class="schedule-name">Intermediate</span></li>
+              <li class="schedule-item"><span class="schedule-day">Thursday</span><span class="schedule-time">6–7 pm</span><span class="schedule-name">Flow</span></li>
+              <li class="schedule-item"><span class="schedule-day">Friday</span><span class="schedule-time">9–10 am</span><span class="schedule-name">Yin Restore</span></li>
+            </ul>
+          </article>
+          <article class="schedule-venue">
+            <div class="eyebrow">Weekly schedule</div><h3>Fort Collins Community Center <span>(off Raintree)</span></h3>
+            <ul class="schedule-list">
+              <li class="schedule-item"><span class="schedule-day">Wednesday</span><span class="schedule-time">2:15–3 pm</span><span class="schedule-name">ARO Chair Yoga</span></li>
+              <li class="schedule-item"><span class="schedule-day">Wednesday</span><span class="schedule-time">3:15–4:15 pm</span><span class="schedule-name">Advanced Beginner</span></li>
+              <li class="schedule-item"><span class="schedule-day">Thursday</span><span class="schedule-time">2:45–3:45 pm</span><span class="schedule-name">Beginner Yoga</span></li>
+              <li class="schedule-item"><span class="schedule-day">Thursday</span><span class="schedule-time">4–5 pm</span><span class="schedule-name">Restorative Yoga &amp; Meditation</span></li>
+              <li class="schedule-item"><span class="schedule-day">Friday</span><span class="schedule-time">10:45–11:45 am</span><span class="schedule-name">ARO Mat Yoga</span></li>
+            </ul>
+          </article>
+        </div>
+        <p class="schedule-note">Class names and times are based on the current weekly schedule.</p>
       </div>
     </section>
     <section class="event-path" id="who-its-for">
