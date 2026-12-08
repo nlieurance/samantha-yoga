@@ -28,7 +28,78 @@
     @media(max-width:800px){.dialog-shell{padding:22px}.booking-form{grid-template-columns:1fr;padding:18px}.booking-form .field.full,.booking-form .form-privacy{grid-column:auto}.workshop-section{padding:67px 0}.workshop-grid{grid-template-columns:1fr}.schedule-section{padding:67px 0}.schedule-venues{grid-template-columns:1fr}.schedule-item{grid-template-columns:1fr;gap:2px}.schedule-venue{padding:24px}.wrap{width:min(100% - 36px,600px)}header{height:72px}.navlinks{gap:16px}.navlinks>a:not(.nav-cta){display:none}.nav-cta{padding:10px 16px}.hero{padding:46px 0 68px}.hero-grid{width:min(100% - 36px,600px);grid-template-columns:1fr;gap:37px}.hero h1{font-size:clamp(3.2rem,13vw,5rem)}.hero-photo{height:min(108vw,480px)}.hero-art{width:min(100%,490px)}.intro-inner,.about-grid,.studio-inner,.event-path-grid,.contact-grid{grid-template-columns:1fr;gap:24px}.intro-inner{gap:12px}.section-heading{display:block}.section-heading p{margin-top:12px}.offerings{padding:67px 0}.about{padding:65px 0}.about-grid{gap:38px}.about-image{height:350px}.about h2{font-size:2.65rem}.studio{padding:67px 0}.studio-inner{gap:35px}.studio-quote{font-size:1.45rem}.event-path{padding:65px 0}.contact{padding:70px 0}.contact-grid{gap:32px}.footer-inner{gap:16px;flex-wrap:wrap}.footer-inner>span:last-child{width:100%}}
     @media(max-width:520px){.cards{grid-template-columns:1fr}.card{min-height:260px;padding:25px}.contact-form{grid-template-columns:1fr;padding:21px}.field.full,.form-privacy{grid-column:auto}.hero-actions{align-items:flex-start;flex-direction:column}.nav-cta{font-size:.75rem}.brand{font-size:1.17rem}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-  </style>
+  
+/* Give signature workshops a distinct stage from the offerings cards. */
+.workshop-section {
+  position: relative;
+  overflow: hidden;
+  padding: 82px 0;
+  background:
+    radial-gradient(circle at 8% 18%, rgba(55,201,202,.2) 0 3px, transparent 4px) 0 0/30px 30px,
+    #e2f7f1;
+}
+.workshop-section > .wrap { position: relative; z-index: 1; }
+.workshop-intro {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  align-items: end;
+  gap: 12px 48px;
+  max-width: none;
+  margin-bottom: 38px;
+}
+.workshop-intro .eyebrow { grid-column: 1 / -1; color: var(--purple); }
+.workshop-intro h2 { max-width: 620px; margin: 0; }
+.workshop-intro p { max-width: 340px; margin: 0 0 5px; }
+.workshop-card {
+  background: #fff !important;
+  border-color: #b9e2da;
+  box-shadow: 0 8px 0 rgba(34,111,103,.1);
+}
+.workshop-card:first-child {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  grid-template-rows: auto auto 1fr;
+  align-items: start;
+  min-height: 230px;
+  padding: 30px 34px;
+  color: #fff;
+  background: var(--purple-dark) !important;
+  border-color: var(--purple-dark);
+  box-shadow: 0 10px 0 var(--yellow);
+}
+.workshop-card:first-child .card-num { grid-column: 1 / -1; margin: 0 0 12px; color: var(--yellow); }
+.workshop-card:first-child h3 { grid-column: 1; margin-bottom: 10px; color: #fff; font-size: 1.9rem; }
+.workshop-card:first-child p { grid-column: 1; max-width: 720px; margin: 0; color: #f0e3f3; }
+.workshop-card:first-child .workshop-book {
+  grid-column: 2;
+  grid-row: 2 / 4;
+  align-self: end;
+  margin: 0 0 3px 28px;
+  color: var(--yellow);
+}
+.workshop-card:first-child .workshop-book span { color: #fff; }
+.workshop-card:not(:first-child) { border-radius: 20px; }
+@media (max-width: 700px) {
+  .workshop-section { padding: 62px 0; }
+  .workshop-intro { grid-template-columns: 1fr; gap: 10px; margin-bottom: 28px; }
+  .workshop-intro .eyebrow { grid-column: 1; }
+  .workshop-card:first-child {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    min-height: 0;
+    padding: 26px;
+  }
+  .workshop-card:first-child .card-num,
+  .workshop-card:first-child h3,
+  .workshop-card:first-child p,
+  .workshop-card:first-child .workshop-book {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .workshop-card:first-child .workshop-book { margin: 22px 0 0; }
+}
+</style>
 </head>
 <body>
   <header>
